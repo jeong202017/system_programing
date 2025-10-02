@@ -1,0 +1,19 @@
+0194:fixme:toolhelp:CreateToolhelp32Snapshot Unimplemented: heap list snapshot
+0194:fixme:toolhelp:CreateToolhelp32Snapshot Unimplemented: heap list snapshot
+0194:err:winediag:ntlm_check_version ntlm_auth was not found. Make sure that ntlm_auth >= 3.0.25 is in your path. Usually, you can find it in the winbind package of your distribution.
+0194:err:ntlm:ntlm_LsaApInitializePackage no NTLM support, expect problems
+0194:fixme:toolhelp:CreateToolhelp32Snapshot Unimplemented: heap list snapshot
+0194:fixme:font:freetype_set_outline_text_metrics failed to read full_nameW for font L"Ani"!
+0194:fixme:nls:RtlGetThreadPreferredUILanguages 00000038, 0496FB44, 0496FB54 0496FB48
+0194:fixme:nls:get_dummy_preferred_ui_language (0x38 0x412 0496FB44 0496FB54 0496FB48) returning a dummy value (current locale)
+0194:fixme:process:RegisterApplicationRestart (L" /RestartByRestartManager:4F6C4B9E-3881-49d8-B3A0-D1154757EFB2",0)
+0194:fixme:ole:CoInitializeSecurity 00000000, -1, 00000000, 00000000, 0, 3, 00000000, 0, 00000000 stub
+0194:fixme:wbemprox:client_security_SetBlanket 6FDD2D10, 05B14BB0, 10, 0, (null), 3, 3, 00000000, 0
+0194:fixme:wbemprox:client_security_Release 6FDD2D10
+0194:fixme:ntdll:NtQuerySystemInformation info_class SYSTEM_PERFORMANCE_INFORMATION
+0194:fixme:ole:CoInitializeSecurity 00000000, -1, 00000000, 00000000, 0, 3, 00000000, 0, 00000000 stub
+0194:fixme:wbemprox:client_security_SetBlanket 6FDD2D10, 05B1C850, 10, 0, (null), 3, 3, 00000000, 0
+0194:fixme:wbemprox:client_security_Release 6FDD2D10
+0194:fixme:process:GetProcessWorkingSetSizeEx (000000CC,0496F364,0496F368,00000000): stub
+0194:fixme:file:NtLockFile I/O completion on lock not implemented yet
+0194:fixme:kernelbase:AppPolicyGetProcessTerminationMethod FFFFFFFA, 0496FEB0
